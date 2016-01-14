@@ -1,7 +1,7 @@
 Welcome to the poi-excel-utils wiki!
 
 ##Download
-- add this following configration to your settings.xml
+- add this following configration to your settings.xml file
 ```
  <profile>
      <id>allow-snapshots</id>
@@ -17,7 +17,7 @@ Welcome to the poi-excel-utils wiki!
    </profile>
 ``` 
 
-- add this following dependency to your pom.xml 
+- add this following dependency to your pom.xml file
 ```
 <dependency>
     <groupId>org.hellojavaer</groupId>
