@@ -1,5 +1,30 @@
 Welcome to the poi-excel-utils wiki!
 
+##Download
+- add this following in your settings.xml
+```
+ <profile>
+     <id>allow-snapshots</id>
+        <activation><activeByDefault>true</activeByDefault></activation>
+     <repositories>
+       <repository>
+         <id>snapshots-repo</id>
+         <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+         <releases><enabled>false</enabled></releases>
+         <snapshots><enabled>true</enabled></snapshots>
+       </repository>
+     </repositories>
+   </profile>
+``` 
+
+- add this following to your pom.xml 
+```
+<dependency>
+    <groupId>org.hellojavaer</groupId>
+    <artifactId>poi-excel-utils</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+</dependency>
+```
 The following examples is based on version [1.0.0-SNAPSHOT](https://github.com/hellojavaer/poi-excel-utils/tree/1.0.0-SNAPSHOT)
 
 ##Read example
