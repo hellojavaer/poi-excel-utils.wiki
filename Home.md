@@ -31,4 +31,4 @@ Welcome to the poi-excel-utils wiki!
 
 ##Write example
 
-![image](https://github.com/hellojavaer/poi-excel-utils/tree/master/src/test/resources/img/write-demo-2.png)
+![image](https://github.com/hellojavaer/poi-excel-utils/blob/master/src/test/resources/img/write-demo-2.png)
