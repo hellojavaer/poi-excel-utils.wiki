@@ -25,10 +25,9 @@ Welcome to the poi-excel-utils wiki!
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
-The following examples is based on version [1.0.0-SNAPSHOT](https://github.com/hellojavaer/poi-excel-utils/tree/1.0.0-SNAPSHOT)
 
 ##Read example
-![image](https://github.com/hellojavaer/poi-excel-utils/tree/master/src/test/resources/img/read-demo-1.png)
+![image](https://github.com/hellojavaer/poi-excel-utils/blob/master/src/test/resources/img/read-demo-1.png)
 
 ##Write example
 
